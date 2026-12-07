@@ -40,7 +40,6 @@ bash add_turboacc.sh --no-sfe
 # bash turboacc2.sh
 
 git clone --depth 1 https://github.com/chenmozhijin/luci-app-socat.git package/luci-app-socat
-git clone --depth 1 https://github.com/y12800/epson-inkjet-printer-escpr-1.8.10.git package/epson
 
 #Passwall
 git clone --depth 1 https://github.com/Openwrt-Passwall/openwrt-passwall.git package/openwrt-passwall
