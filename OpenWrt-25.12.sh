@@ -55,6 +55,7 @@ git clone --depth 1 https://github.com/LazuliKao/luci-theme-fluent.git package/d
 git clone --depth 1 https://github.com/mrjoechen/luci-theme-carbon package/deng/luci-theme-carbon
 
 #软件
+git clone --depth 1 https://github.com/sirpdboy/luci-app-partexp package/deng/luci-app-partexp
 git clone --depth 1 https://github.com/lisaac/luci-app-diskman.git package/deng/luci-app-diskman
 git clone --depth 1 https://github.com/kenzok78/luci-app-adguardhome package/deng/luci-app-adguardhome
 git clone --depth 1 https://github.com/sirpdboy/luci-app-ddns-go package/deng/luci-app-ddns-go
